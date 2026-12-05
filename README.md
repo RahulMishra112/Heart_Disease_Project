@@ -1,1 +1,193 @@
-# Heart_Disease_Project
+# ❤️ Explainable Heart Disease Risk Prediction Using Classical Machine Learning
+
+## 📌 Project Overview
+
+This project focuses on predicting the risk of heart disease using classical Machine Learning algorithms. It uses the **Cleveland Heart Disease Dataset** from the UCI Machine Learning Repository to train and evaluate different classification models.
+
+The main objective is to compare multiple ML algorithms and identify how effectively they can classify whether a person is likely to have heart disease based on medical attributes.
+
+The project also includes a **Streamlit web application** that provides an interactive interface for using the trained prediction system.
+
+## 🎯 Objectives
+
+- Predict the presence of heart disease using patient health-related attributes.
+- Apply and compare different classical Machine Learning algorithms.
+- Evaluate model performance using standard classification metrics.
+- Build an interactive web application using Streamlit.
+- Explore the factors that influence heart disease predictions.
+
+## 📊 Dataset
+
+**Dataset:** Cleveland Heart Disease Dataset  
+**Source:** UCI Machine Learning Repository
+
+Dataset URL:  
+https://archive.ics.uci.edu/ml/machine-learning-databases/heart-disease/processed.cleveland.data
+
+The dataset contains 14 attributes, including the target variable.
+
+### Features
+
+| Feature | Description |
+|---|---|
+| age | Age of the patient |
+| sex | Sex of the patient |
+| cp | Chest pain type |
+| trestbps | Resting blood pressure |
+| chol | Serum cholesterol |
+| fbs | Fasting blood sugar |
+| restecg | Resting electrocardiographic results |
+| thalach | Maximum heart rate achieved |
+| exang | Exercise-induced angina |
+| oldpeak | ST depression induced by exercise |
+| slope | Slope of the peak exercise ST segment |
+| ca | Number of major vessels |
+| thal | Thalassemia |
+| target | Heart disease diagnosis |
+
+**Target variable:** The original target values range from 0 to 4. They are converted into a binary classification problem:
+
+- `0` – No heart disease
+- `1` – Presence of heart disease
+
+## 🤖 Machine Learning Algorithms
+
+The following classification algorithms are used:
+
+1. Logistic Regression
+2. K-Nearest Neighbors (KNN)
+3. Decision Tree Classifier
+4. Random Forest Classifier
+5. Support Vector Machine (SVM)
+
+## 📈 Model Evaluation
+
+The models are evaluated using the following performance metrics:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC Score
+- 5-Fold Cross-Validation
+
+These metrics help compare model performance and understand the effectiveness of each classification algorithm.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data manipulation |
+| NumPy | Numerical computation |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning |
+| Streamlit | Interactive web application |
+| Jupyter Notebook | Model development and experimentation |
+
+## 📂 Project Structure
+
+```text
+Heart_Disease_Project/
+│
+├── Heart_Disease_Risk_Classification (2).ipynb
+├── main.py
+├── requirements.txt
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/RahulMishra112/Heart_Disease_Project.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Heart_Disease_Project
+```
+
+### 3. Create a Virtual Environment (Recommended)
+
+```bash
+python -m venv venv
+```
+
+Activate the environment:
+
+**Windows:**
+```bash
+venv\Scripts\activate
+```
+
+**Mac/Linux:**
+```bash
+source venv/bin/activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the Streamlit Application
+
+```bash
+streamlit run main.py
+```
+
+The application will open in your browser, usually at:
+
+```text
+http://localhost:8501
+```
+
+## 🚀 Application Features
+
+- Interactive Streamlit interface.
+- Heart disease risk prediction based on input features.
+- Comparison of multiple classical ML algorithms.
+- Model evaluation using classification metrics.
+- User-friendly prediction workflow.
+
+*Note: The exact features available depend on the current implementation in `main.py`.*
+
+## 🔬 Project Workflow
+
+1. Load the Cleveland Heart Disease Dataset.
+2. Perform data cleaning and preprocessing.
+3. Handle missing values.
+4. Convert the target variable into binary classes.
+5. Train multiple classification models.
+6. Evaluate models using performance metrics.
+7. Compare model performance.
+8. Integrate the prediction workflow into a Streamlit application.
+
+## 🔮 Future Improvements
+
+- Add more advanced explainability techniques such as SHAP or LIME.
+- Improve model performance through hyperparameter tuning.
+- Add interactive feature importance visualizations.
+- Explore additional medical datasets.
+- Improve the user interface and prediction dashboard.
+
+## ⚠️ Disclaimer
+
+This project is developed for educational and research purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. Predictions generated by this system should not be used as the sole basis for medical decisions.
+
+## 👨‍💻 Author
+
+**Rahul Mishra**
+
+- GitHub: [RahulMishra112](https://github.com/RahulMishra112)
+- Project Repository: [Heart Disease Risk Prediction](https://github.com/RahulMishra112/Heart_Disease_Project)
+- Link - https://heartdiseaseproject1.streamlit.app/
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
